@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =====================================================
+       SEO — Meta tags optimizadas con keywords clave
+       ===================================================== -->
+  <title>Bárbara Cisneros | Coach de Hogar y Bienestar — Orden y calma en tu casa real</title>
+  <meta name="description"
+    content="Bárbara Cisneros es coach de hogar y bienestar especializada en coaching para el orden del hogar, orden y bienestar emocional. Te acompaño para que tu casa sea tu refugio y alivio." />
+  <meta name="keywords"
+    content="coach de hogar y bienestar, coaching para el orden del hogar, orden y bienestar emocional, casa como refugio, armonización del hogar, house coaching, ordenar el hogar" />
+  <meta name="author" content="Bárbara Cisneros" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bárbara Cisneros | Coach de Hogar y Bienestar" />
+  <meta property="og:description"
+    content="Te acompaño con coaching y mirada integral para que tu hogar te sostenga y te alivie la vida real." />
+  <meta property="og:image" content="img/hero.png" />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- Fuentes de Google Fonts: Lora (titular) + Lato (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS personalizado del proyecto -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- =====================================================
+       1. NAVEGACIÓN PRINCIPAL (STICKY)
+       ===================================================== -->
+  <header id="nav-principal" class="nav" role="banner">
+    <div class="contenedor nav__inner">
+
+      <!-- Logo / Nombre -->
+      <a href="#inicio" class="nav__logo" aria-label="Bárbara Cisneros - Ir al inicio">
+        Bárbara <span>Cisneros</span>
+      </a>
+
+      <!-- Menú principal (desktop) -->
+      <nav aria-label="Menú principal">
+        <ul class="nav__enlaces" id="nav-lista">
+          <li><a href="#servicios">Metodología</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li>
+            <a href="#contacto" class="btn btn--nav" id="cta-nav">
+              Solicita tu toma de contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Botón hamburguesa para móvil -->
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="nav-mobile">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <nav aria-label="Menú móvil">
+      <ul class="nav__mobile" id="nav-mobile">
+        <li><a href="#servicios">Metodología</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#contacto" class="btn btn--primario" style="margin: 0.5rem 2rem; display:inline-block;">Solicita tu
+            toma de contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         2. HERO SECTION
+         ===================================================== -->
+    <section class="hero" id="inicio" aria-label="Sección de bienvenida">
+
+      <!-- Columna de texto -->
+      <div class="hero__contenido">
+
+        <p class="hero__pretitulo animar-entrada">
+          Coach de Hogar y Bienestar
+        </p>
+
+        <h1 class="hero__titulo animar-entrada delay-1">
+          No solo ordeno espacios: te acompaño en tu proceso para que tu hogar, y tu vida en él, se vuelvan más ligeros
+          y habitables.
+        </h1>
+
+        <p class="hero__subtitulo animar-entrada delay-2">
+          Aquí no hay juicios ni promesas vacías. Solo acompañamiento real, con mirada integral, para ayudarte a salir
+          del caos y encontrar calma y bienestar, en tu casa y en ti.
+        </p>
+
+        <div class="hero__botones animar-entrada delay-3">
+          <a href="#contacto" class="btn btn--primario btn--grande" id="cta-hero-principal">
+            Solicita tu toma de contacto gratuita
+          </a>
+          <a href="#servicios" class="btn btn--secundario btn--grande" id="cta-hero-info">
+            Conoce cómo trabajo
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Columna de imagen -->
+      <div class="hero__imagen">
+        <img src="img/hero.png"
+          alt="Salón acogedor con luz natural suave, muebles de madera y plantas verdes — hogar real y habitable"
+          loading="eager" fetchpriority="high" />
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         3. BANNER DE TRANSICIÓN
+         ===================================================== -->
+    <section class="banner-transicion" aria-label="Propósito de Bárbara Cisneros">
+      <p class="banner-transicion__texto animar-entrada">
+        "Te acompaño con coaching y mirada integral para que tu hogar te sostenga y te alivie la vida real."
+      </p>
+    </section>
+
+
+    <!-- =====================================================
+         4. PARA QUIÉN ES
+         ===================================================== -->
+    <section class="para-quien seccion" id="para-quien" aria-labelledby="para-quien-titulo">
+      <div class="contenedor">
+        <div class="para-quien__interior">
+
+          <!-- Texto principal -->
+          <div>
+            <p class="para-quien__label animar-entrada">Para quién es</p>
+            <p class="para-quien__texto animar-entrada delay-1" id="para-quien-titulo">
+              "Si buscas a alguien que no te juzgue, no te venda humo y se meta contigo en tu propio caos para ayudarte
+              a salir de él, con una sonrisa y una casa que se sostiene… aquí estoy."
+            </p>
+          </div>
+
+          <!-- Microcopy destacado -->
+          <div class="para-quien__microcopy">
+            <div class="microcopy__item animar-entrada delay-1">
+              <p>Hogar real. Calma real.</p>
+            </div>
+            <div class="microcopy__item animar-entrada delay-2">
+              <p>Menos ruido. Más vida.</p>
+            </div>
+            <div class="microcopy__item animar-entrada delay-3">
+              <p>Orden que se vive, no que se posa.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         5. DIFERENCIACIÓN (SECCIÓN COMPARATIVA)
+         ===================================================== -->
+    <section class="diferenciacion seccion" id="servicios" aria-labelledby="diferenciacion-titulo">
+      <div class="contenedor">
+
+        <div class="diferenciacion__encabezado">
+          <span class="seccion__etiqueta animar-entrada">¿Qué es el house coaching?</span>
+          <h2 class="seccion__titulo animar-entrada delay-1" id="diferenciacion-titulo">
+            Entender la diferencia lo cambia todo
+          </h2>
+        </div>
+
+        <!-- Tarjetas comparativas -->
+        <div class="tarjetas-grid">
+
+          <!-- Tarjeta 1: Home Staging -->
+          <div class="tarjeta animar-entrada delay-1">
+            <p class="tarjeta__numero">01</p>
+            <h3 class="tarjeta__titulo">Home staging</h3>
+            <p class="tarjeta__texto">
+              Preparar una casa para vender o alquilar, para gustar a muchos.
+            </p>
+          </div>
+
+          <!-- Tarjeta 2: Decoración e interiorismo -->
+          <div class="tarjeta animar-entrada delay-2">
+            <p class="tarjeta__numero">02</p>
+            <h3 class="tarjeta__titulo">Decoración e interiorismo</h3>
+            <p class="tarjeta__texto">
+              Diseño, estilo y funcionalidad visual.
+            </p>
+          </div>
+
+          <!-- Tarjeta 3: House Coaching (DESTACADA) -->
+          <div class="tarjeta tarjeta--destacada animar-entrada delay-3">
+            <span class="tarjeta__badge">Mi enfoque</span>
+            <p class="tarjeta__numero">03</p>
+            <h3 class="tarjeta__titulo">House coaching</h3>
+            <p class="tarjeta__texto">
+              Tu casa a tu servicio: orden + hábitos + bienestar emocional.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Cita de cierre -->
+        <blockquote class="diferenciacion__cita animar-entrada">
+          "Yo empiezo por lo más importante: quién eres tú y cómo vives. Porque si no, da igual lo bonita que quede: no
+          la vas a sostener."
+        </blockquote>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         6. SERVICIOS — NIVELES DE INTERVENCIÓN Y MODALIDADES
+         ===================================================== -->
+    <section class="servicios seccion" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="contenedor">
+
+        <!-- Encabezado de sección -->
+        <div class="servicios__encabezado">
+          <span class="seccion__etiqueta animar-entrada">Metodología y Servicios</span>
+          <h2 class="seccion__titulo animar-entrada delay-1" id="servicios-titulo">
+            No todas las casas —ni todas las personas— necesitan lo mismo.
+          </h2>
+          <p class="servicios__intro animar-entrada delay-2">
+            Mi acompañamiento se adapta a tu energía y momento vital.
+          </p>
+        </div>
+
+        <!-- Los 3 Niveles de Intervención -->
+        <div class="niveles-grid">
+
+          <!-- Nivel 1 -->
+          <article class="nivel animar-entrada delay-1">
+            <div class="nivel__numero" aria-hidden="true">I</div>
+            <h3 class="nivel__nombre">Preludio del Hogar</h3>
+            <p class="nivel__scope">Diagnóstico de una habitación</p>
+            <p class="nivel__descripcion">
+              Para empezar por algo concreto sin saturarte y sentir un alivio real e inmediato.
+            </p>
+          </article>
+
+          <!-- Nivel 2 -->
+          <article class="nivel animar-entrada delay-2">
+            <div class="nivel__numero" aria-hidden="true">II</div>
+            <h3 class="nivel__nombre">Melodía del Hogar</h3>
+            <p class="nivel__scope">Diagnóstico de varias zonas</p>
+            <p class="nivel__descripcion">
+              Para espacios que, juntos, sostienen tu día a día (ej. cocina y salón).
+            </p>
+          </article>
+
+          <!-- Nivel 3 -->
+          <article class="nivel nivel--destacado animar-entrada delay-3">
+            <div class="nivel__numero" aria-hidden="true">III</div>
+            <h3 class="nivel__nombre">Sinfonía del Hogar</h3>
+            <p class="nivel__scope">Diagnóstico de toda la casa</p>
+            <p class="nivel__descripcion">
+              Una mirada global para que tu hogar completo devuelva la sensación de pertenencia.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Modalidades de trabajo -->
+        <div class="modalidades animar-entrada">
+          <h3 class="modalidades__titulo">Tras el diagnóstico, tú eliges cómo seguimos</h3>
+          <div class="modalidades__lista">
+
+            <div class="modalidad">
+              <span class="modalidad__icono" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+                </svg>
+              </span>
+              <div>
+                <strong class="modalidad__nombre">Modalidad Guiada</strong>
+                <p class="modalidad__texto">Yo diseño, tú ejecutas a tu ritmo.</p>
+              </div>
+            </div>
+
+            <div class="modalidad">
+              <span class="modalidad__icono" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 00-3-3.87" />
+                  <path d="M16 3.13a4 4 0 010 7.75" />
+                </svg>
+              </span>
+              <div>
+                <strong class="modalidad__nombre">Modalidad Acompañada</strong>
+                <p class="modalidad__texto">Intervenimos juntas.</p>
+              </div>
+            </div>
+
+            <div class="modalidad">
+              <span class="modalidad__icono" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </span>
+              <div>
+                <strong class="modalidad__nombre">Modalidad Premium</strong>
+                <p class="modalidad__texto">Formato llave en mano, tú delegas.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Entregables -->
+        <div class="entregables animar-entrada delay-2">
+          <h3 class="entregables__titulo">Qué te llevas</h3>
+          <ul class="entregables__lista">
+
+            <li class="entregable">
+              <span class="entregable__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                  <polyline points="10 9 9 9 8 9" />
+                </svg>
+              </span>
+              <span>Hoja de ruta personalizada</span>
+            </li>
+
+            <li class="entregable">
+              <span class="entregable__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+                </svg>
+              </span>
+              <span>Checklist funcional por zona</span>
+            </li>
+
+            <li class="entregable">
+              <span class="entregable__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </span>
+              <span>Guía de mantenimiento de 30 días con rutinas realistas</span>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- CTA de la sección -->
+        <div class="servicios__cta animar-entrada delay-3">
+          <a href="#contacto" class="btn btn--primario btn--grande" id="cta-servicios">
+            Solicita tu toma de contacto gratuita
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         7. CASOS REALES Y TESTIMONIOS
+         ===================================================== -->
+    <section class="casos-reales seccion" id="casos-reales" aria-labelledby="casos-titulo">
+      <div class="contenedor">
+
+        <div class="casos-reales__encabezado">
+          <span class="seccion__etiqueta animar-entrada">Casos reales</span>
+          <h2 class="seccion__titulo animar-entrada delay-1" id="casos-titulo">
+            Hogares reales, cambios reales
+          </h2>
+          <p class="animar-entrada delay-2" style="max-width:520px;margin:1rem auto 0;color:var(--color-texto-suave);">
+            Estas no son casas de revista. Son espacios donde se vive, con toda su humanidad.
+          </p>
+        </div>
+
+        <!-- Galería antes/después -->
+        <div class="galeria-grid">
+
+          <div class="galeria-item animar-entrada delay-1">
+            <img src="img/antes-despues-cocina.png"
+              alt="Antes y después de una cocina transformada: del caos ordenado con calidez a un espacio funcional y limpio"
+              loading="lazy" />
+            <span class="galeria-item__label">Cocina · Antes y después</span>
+          </div>
+
+          <div class="galeria-item animar-entrada delay-2">
+            <img src="img/antes-despues-salon.png"
+              alt="Antes y después de un salón real: de un espacio cargado a un rincón sereno y habitado"
+              loading="lazy" />
+            <span class="galeria-item__label">Salón · Antes y después</span>
+          </div>
+
+        </div>
+
+        <!-- Testimonios -->
+        <h3 style="font-family:var(--fuente-titular);font-size:1.5rem;margin-bottom:2rem;text-align:center;"
+          class="animar-entrada">
+          Lo que dicen las personas que han pasado por este proceso
+        </h3>
+
+        <div class="testimonios">
+
+          <!-- Testimonio 1 -->
+          <article class="testimonio animar-entrada delay-1">
+            <p class="testimonio__texto">
+              "Llegué con una cocina que me daba ansiedad cada mañana. Ahora entro y me siento en casa de verdad.
+              Bárbara no solo organizó el espacio, me ayudó a entender por qué lo tenía así."
+            </p>
+            <div class="testimonio__autor">
+              <div class="testimonio__avatar" aria-hidden="true">M</div>
+              <div class="testimonio__nombre">
+                <strong>Marta R.</strong>
+                <span>Proceso de acompañamiento completo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 2 -->
+          <article class="testimonio animar-entrada delay-2">
+            <p class="testimonio__texto">
+              "Me daba vergüenza enseñar mi casa. Bárbara entró sin juzgar y sin venderme nada que no necesitara. Tres
+              meses después, por fin bajo los hombros cuando llego a casa."
+            </p>
+            <div class="testimonio__autor">
+              <div class="testimonio__avatar" aria-hidden="true">L</div>
+              <div class="testimonio__nombre">
+                <strong>Laura V.</strong>
+                <span>Sesión diagnóstica + proceso</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 3 -->
+          <article class="testimonio animar-entrada delay-3">
+            <p class="testimonio__texto">
+              "Pensaba que mi problema era de tiempo. Resultó que era de hábitos que no me funcionaban. El proceso fue
+              amable, sin prisa y completamente adaptado a mi vida."
+            </p>
+            <div class="testimonio__autor">
+              <div class="testimonio__avatar" aria-hidden="true">A</div>
+              <div class="testimonio__nombre">
+                <strong>Ana C.</strong>
+                <span>Cliente en proceso activo</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         8. SOBRE MÍ
+         ===================================================== -->
+    <section class="sobre-mi seccion" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+      <div class="contenedor">
+        <div class="sobre-mi__interior">
+
+          <!-- Columna imagen -->
+          <div class="sobre-mi__imagen-wrap animar-entrada">
+            <img src="img/barbara.png"
+              alt="Bárbara Cisneros, Coach de Hogar y Bienestar, en un ambiente cálido y acogedor en casa"
+              loading="lazy" />
+            <div class="sobre-mi__decoracion" aria-hidden="true"></div>
+          </div>
+
+          <!-- Columna texto -->
+          <div>
+            <span class="seccion__etiqueta animar-entrada">Sobre mí</span>
+
+            <h2 class="sobre-mi__titulo animar-entrada delay-1" id="sobre-mi-titulo">
+              Soy Bárbara Cisneros y sé lo que pesa una casa cuando la vida te arrolla.
+            </h2>
+
+            <div class="sobre-mi__texto animar-entrada delay-2">
+              <p>
+                No nací con una varita mágica del orden ni pretendo que tu casa parezca un museo de exposición. Sé lo
+                que es llegar a casa después de un día agotador y sentir que, en lugar de un refugio, tienes una lista
+                interminable de tareas pendientes mirándote desde cada rincón.
+              </p>
+              <br>
+              <p>
+                Por eso me formé como Coach de Hogar y Bienestar. Comprendí que el verdadero orden no va de comprar
+                cajas bonitas, esconder el caos o seguir reglas estrictas de decoración. Va de entender quién eres, cómo
+                vives y qué te está robando la energía.
+              </p>
+              <br>
+              <p>
+                Mi objetivo no es solo organizar tus armarios, sino acompañarte desde la empatía más absoluta. Me meto
+                contigo en tu propio caos para desenredarlo juntas, creando sistemas reales y adaptados a tu vida
+                cotidiana. Quiero ayudarte a bajar los hombros, soltar la carga mental y conseguir que tu casa, por fin,
+                sea ese lugar que te sostenga.
+              </p>
+            </div>
+
+            <span class="sobre-mi__firma animar-entrada delay-3">— Bárbara</span>
+
+            <div class="animar-entrada delay-3" style="margin-top:2.5rem;">
+              <a href="#reserva" class="btn btn--primario btn--grande" id="cta-sobre-mi">
+                Reserva tu sesión diagnóstica gratuita
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         9. FAQ — PREGUNTAS FRECUENTES (ACORDEÓN)
+         ===================================================== -->
+    <section class="faq seccion" id="faq" aria-labelledby="faq-titulo">
+      <div class="contenedor">
+
+        <div class="faq__encabezado">
+          <span class="seccion__etiqueta animar-entrada">FAQ</span>
+          <h2 class="seccion__titulo animar-entrada delay-1" id="faq-titulo">
+            Preguntas frecuentes
+          </h2>
+          <p class="animar-entrada delay-2"
+            style="max-width:480px;margin:0.75rem auto 0;color:var(--color-texto-suave);">
+            Las dudas que más me preguntan antes de dar el primer paso.
+          </p>
+        </div>
+
+        <div class="faq__lista" role="list">
+
+          <!-- Pregunta 1 -->
+          <div class="faq__item animar-entrada delay-1" role="listitem">
+            <button class="faq__pregunta" aria-expanded="false" aria-controls="faq-resp-1" id="faq-btn-1">
+              <span class="faq__pregunta-texto">
+                Me da mucha vergüenza mi desorden. ¿Tengo que recoger antes de nuestra primera sesión?
+              </span>
+              <span class="faq__icono" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq__respuesta" id="faq-resp-1" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                ¡Para nada! De hecho, es fundamental que no lo hagas. Necesito ver tu casa tal y como es en un día
+                normal, con su caos habitual. Te aseguro que aquí no hay juicios ni miradas críticas, solo ganas de
+                entender qué te está fallando para poder ponerle solución juntas.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 2 -->
+          <div class="faq__item animar-entrada delay-1" role="listitem">
+            <button class="faq__pregunta" aria-expanded="false" aria-controls="faq-resp-2" id="faq-btn-2">
+              <span class="faq__pregunta-texto">
+                ¿En qué se diferencia tu trabajo de contratar a alguien que me ordene la casa?
+              </span>
+              <span class="faq__icono" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq__respuesta" id="faq-resp-2" role="region" aria-labelledby="faq-btn-2">
+              <p>
+                Si alguien va y te ordena la casa, es muy probable que en dos semanas vuelva a estar igual. El house
+                coaching es un proceso de acompañamiento. No impongo mi método, sino que escucho tus necesidades y
+                trabajamos tus hábitos. Creamos un orden sostenible y a tu medida para que tú puedas mantenerlo a largo
+                plazo sin que suponga un esfuerzo extra.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 3 -->
+          <div class="faq__item animar-entrada delay-2" role="listitem">
+            <button class="faq__pregunta" aria-expanded="false" aria-controls="faq-resp-3" id="faq-btn-3">
+              <span class="faq__pregunta-texto">
+                Me da miedo que me obligues a tirar cosas con valor sentimental...
+              </span>
+              <span class="faq__icono" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq__respuesta" id="faq-resp-3" role="region" aria-labelledby="faq-btn-3">
+              <p>
+                Nunca te obligaré a deshacerte de nada. El proceso de soltar objetos es íntimo y emocional. Yo te guiaré
+                con las preguntas adecuadas para que tú misma decidas qué suma en tu vida actual y qué es solo ruido
+                visual. Tú tienes siempre el control y la última palabra.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 4 -->
+          <div class="faq__item animar-entrada delay-2" role="listitem">
+            <button class="faq__pregunta" aria-expanded="false" aria-controls="faq-resp-4" id="faq-btn-4">
+              <span class="faq__pregunta-texto">
+                Siento que no me da la vida. ¿Cómo voy a sacar tiempo para este proceso?
+              </span>
+              <span class="faq__icono" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq__respuesta" id="faq-resp-4" role="region" aria-labelledby="faq-btn-4">
+              <p>
+                Precisamente porque sientes que no te da la vida, necesitas que tu casa deje de robarte energía. Nos
+                adaptaremos a tu ritmo y a tu momento vital. El objetivo de este proceso no es darte más trabajo, sino
+                implementar soluciones prácticas que te devuelvan tiempo libre y tranquilidad mental cada día.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 5 -->
+          <div class="faq__item animar-entrada delay-3" role="listitem">
+            <button class="faq__pregunta" aria-expanded="false" aria-controls="faq-resp-5" id="faq-btn-5">
+              <span class="faq__pregunta-texto">
+                ¿En qué consiste la toma de contacto y la sesión diagnóstica?
+              </span>
+              <span class="faq__icono" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq__respuesta" id="faq-resp-5" role="region" aria-labelledby="faq-btn-5">
+              <p>
+                El primer paso es una breve <strong>toma de contacto gratuita</strong> (por videollamada) para
+                conocernos, explicarte mis servicios y valorar si mi enfoque es lo que necesitas en este momento — sin
+                ningún tipo de compromiso. Si decidimos avanzar, el verdadero punto de partida es la <strong>Sesión
+                  Diagnóstica</strong> (desde <strong>55€ online</strong> o <strong>70€ presencial</strong>). En ella
+                evaluamos tu espacio a fondo, trazamos un mapa claro y te entrego una hoja de ruta con las prioridades
+                reales para tu hogar.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         10. FORMULARIO DE CONTACTO
+         ===================================================== -->
+    <section class="contacto seccion" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor">
+
+        <div class="contacto__interior">
+
+          <!-- Columna izquierda: Texto -->
+          <div class="contacto__texto">
+            <span class="seccion__etiqueta animar-entrada">Contacto</span>
+            <h2 class="seccion__titulo animar-entrada delay-1" id="contacto-titulo">
+              Díme por dónde empezamos
+            </h2>
+            <p class="animar-entrada delay-2" style="color:var(--color-texto-suave);line-height:1.85;margin-top:1rem;">
+              Si tienes alguna duda, si quieres contarme cómo es tu situación o simplemente quieres saber si podemos
+              trabajar juntas, escríbeme. Sin compromisos y sin prisa.
+            </p>
+
+            <!-- Datos de contacto directos -->
+            <div class="contacto__datos animar-entrada delay-3">
+              <div class="contacto__dato">
+                <span class="contacto__dato-icono" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <a href="mailto:hola@barbaracisneros.es" class="contacto__dato-texto">hola@barbaracisneros.es</a>
+              </div>
+              <div class="contacto__dato">
+                <span class="contacto__dato-icono" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </span>
+                <a href="#" class="contacto__dato-texto">@barbaracisneros</a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Columna derecha: Formulario -->
+          <div class="contacto__form-wrap animar-entrada delay-2">
+            <form class="contacto__form" id="formulario-contacto" novalidate aria-label="Formulario de contacto">
+
+              <!-- Nombre -->
+              <div class="form__grupo">
+                <label class="form__label" for="campo-nombre">Tu nombre <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="text" id="campo-nombre" name="nombre" placeholder="Cómo te llamas"
+                  autocomplete="given-name" required />
+                <span class="form__error" id="error-nombre" aria-live="polite"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="form__grupo">
+                <label class="form__label" for="campo-email">Tu email <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="email" id="campo-email" name="email" placeholder="tu@email.com"
+                  autocomplete="email" required />
+                <span class="form__error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <!-- Teléfono (opcional) -->
+              <div class="form__grupo">
+                <label class="form__label" for="campo-telefono">
+                  Teléfono <span class="form__opcional">(opcional)</span>
+                </label>
+                <input class="form__input" type="tel" id="campo-telefono" name="telefono" placeholder="+34 600 000 000"
+                  autocomplete="tel" />
+              </div>
+
+              <!-- Asunto -->
+              <div class="form__grupo">
+                <label class="form__label" for="campo-asunto">Asunto</label>
+                <select class="form__input form__select" id="campo-asunto" name="asunto">
+                  <option value="" disabled selected>Selecciona un tema…</option>
+                  <option value="sesion">Quiero reservar la sesión diagnóstica gratuita</option>
+                  <option value="info">Pedir información sobre los servicios</option>
+                  <option value="presupuesto">Solicitar un presupuesto</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <!-- Mensaje -->
+              <div class="form__grupo">
+                <label class="form__label" for="campo-mensaje">Tu mensaje <span aria-hidden="true">*</span></label>
+                <textarea class="form__input form__textarea" id="campo-mensaje" name="mensaje"
+                  placeholder="Cuéntame dónde estás, qué te pesa y qué necesitas cambiar…" rows="5" required></textarea>
+                <span class="form__error" id="error-mensaje" aria-live="polite"></span>
+              </div>
+
+              <!-- Privacidad -->
+              <div class="form__grupo form__grupo--check">
+                <label class="form__check-label">
+                  <input type="checkbox" id="campo-privacidad" name="privacidad" required />
+                  <span>He leído y acepto la <a href="#" class="form__link">Política de Privacidad</a></span>
+                </label>
+                <span class="form__error" id="error-privacidad" aria-live="polite"></span>
+              </div>
+
+              <!-- Botón de envío -->
+              <button type="submit" class="btn btn--primario btn--grande btn--full" id="btn-enviar">
+                Enviar mensaje
+              </button>
+
+            </form>
+
+            <!-- Estado de éxito (oculto hasta el envío) -->
+            <div class="form__exito" id="form-exito" aria-live="polite" aria-atomic="true" hidden>
+              <div class="form__exito-icono" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <h3 class="form__exito-titulo">¡Mensaje recibido!</h3>
+              <p class="form__exito-texto">
+                Gracias por escribirme. Te responderé en menos de 24 horas. ¡Hasta pronto!
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       10. FOOTER
+       ===================================================== -->
+  <footer class="footer" id="reserva" aria-label="Pie de página y llamada a la acción">
+
+    <h2 class="footer__titular animar-entrada">Tu casa puede sostenerte.</h2>
+
+    <p class="footer__ubicacion animar-entrada delay-1">
+      Servicios presenciales en Guadalajara (Cabanillas del Campo), Madrid y alrededores.<br>
+      Acompañamiento online sin fronteras.
+    </p>
+
+    <div class="footer__cta animar-entrada delay-2">
+      <a href="#contacto" class="btn btn--primario btn--grande" id="cta-footer">
+        Solicita tu toma de contacto
+      </a>
+    </div>
+
+    <!-- Logo en footer -->
+    <p
+      style="font-family:var(--fuente-titular);font-size:1.1rem;color:rgba(255,255,255,0.35);margin-bottom:2rem;letter-spacing:-0.01em;">
+      Bárbara Cisneros · Coach de Hogar y Bienestar
+    </p>
+
+    <!-- Enlaces de pie -->
+    <nav class="footer__links" aria-label="Enlaces del pie de página">
+      <a href="#" id="link-aviso-legal">Aviso Legal</a>
+      <a href="#" id="link-privacidad">Política de Privacidad</a>
+      <a href="mailto:hola@barbaracisneros.es" id="link-contacto">Contacto</a>
+      <a href="#" id="link-instagram" aria-label="Instagram de Bárbara Cisneros">Instagram</a>
+      <a href="#" id="link-linkedin" aria-label="LinkedIn de Bárbara Cisneros">LinkedIn</a>
+    </nav>
+
+    <p class="footer__copy">
+      &copy; 2025 Bárbara Cisneros · Coach de Hogar y Bienestar · Todos los derechos reservados.
+    </p>
+
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/34648734169" target="_blank" rel="noopener noreferrer" class="whatsapp-btn"
+    aria-label="Chatear por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+
+</body>
+
+</html>
